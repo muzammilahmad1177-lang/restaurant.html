@@ -1,0 +1,538 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurant Website</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#fafafa;
+}
+
+header{
+background:#8B0000;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:32px;
+font-weight:bold;
+color:#fff;
+}
+
+nav a{
+color:#fff;
+text-decoration:none;
+margin-left:25px;
+font-size:18px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#FFD700;
+}
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:80px 8%;
+background:#fff8f0;
+}
+
+.hero-text{
+width:50%;
+}
+
+.hero-text h1{
+font-size:55px;
+color:#8B0000;
+margin-bottom:20px;
+}
+
+.hero-text p{
+font-size:20px;
+color:#555;
+line-height:30px;
+margin-bottom:25px;
+}
+
+.hero-text button{
+padding:15px 35px;
+background:#8B0000;
+color:#fff;
+border:none;
+border-radius:6px;
+font-size:18px;
+cursor:pointer;
+}
+
+.hero-image{
+width:45%;
+text-align:center;
+}
+
+.hero-image img{
+width:100%;
+max-width:420px;
+border-radius:12px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">🍔 Food House</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Menu</a>
+<a href="#">Gallery</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Delicious Food</h1>
+
+<p>Fresh, Tasty and Healthy Meals Delivered to Your Doorstep.</p>
+
+<button id="orderBtn">Order Now</button>
+
+</div>
+
+<div class="hero-image">
+
+<img src="https://picsum.photos/420/500?food" alt="Food">
+
+</div>
+
+</section>
+
+<script>
+
+document.getElementById("orderBtn").onclick=function(){
+
+alert("Welcome to Food House!");
+
+};
+};
+
+</script>
+
+<style>
+
+.menu{
+padding:80px 8%;
+background:#ffffff;
+text-align:center;
+}
+
+.menu h2{
+font-size:42px;
+color:#8B0000;
+margin-bottom:40px;
+}
+
+.menu-box{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:30px;
+}
+
+.food-card{
+width:280px;
+background:#fff8f0;
+border-radius:12px;
+padding:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+transition:.3s;
+}
+
+.food-card:hover{
+transform:translateY(-10px);
+}
+
+.food-card img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.food-card h3{
+margin:15px 0 10px;
+font-size:24px;
+color:#8B0000;
+}
+
+.food-card p{
+color:#666;
+margin-bottom:15px;
+}
+
+.price{
+font-size:22px;
+font-weight:bold;
+color:#e63946;
+margin-bottom:15px;
+}
+
+.food-card button{
+padding:12px 25px;
+background:#8B0000;
+color:#fff;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+</style>
+
+<section class="menu">
+
+<h2>Our Popular Menu</h2>
+
+<div class="menu-box">
+
+<div class="food-card">
+<img src="https://picsum.photos/300/200?pizza" alt="Pizza">
+<h3>Pizza</h3>
+<p>Cheesy and Delicious Pizza</p>
+<div class="price">$15</div>
+<button>Order Now</button>
+</div>
+
+<div class="food-card">
+<img src="https://picsum.photos/300/200?burger" alt="Burger">
+<h3>Burger</h3>
+<p>Juicy Beef Burger</p>
+<div class="price">$10</div>
+<button>Order Now</button>
+</div>
+
+<div class="food-card">
+<img src="https://picsum.photos/300/200?pasta" alt="Pasta">
+<h3>Pasta</h3>
+<p>Italian Creamy Pasta</p>
+<div class="price">$12</div>
+<button>Order Now</button>
+</div>
+
+</div>
+
+</section>
+<style>
+
+.special{
+padding:80px 8%;
+background:#fff8f0;
+text-align:center;
+}
+
+.special h2{
+font-size:42px;
+color:#8B0000;
+margin-bottom:40px;
+}
+
+.special-box{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:30px;
+}
+
+.special-card{
+width:300px;
+background:#fff;
+border-radius:12px;
+padding:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+transition:.3s;
+}
+
+.special-card:hover{
+transform:scale(1.05);
+}
+
+.special-card img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.special-card h3{
+margin:15px 0;
+color:#8B0000;
+}
+
+.gallery{
+padding:80px 8%;
+background:#ffffff;
+text-align:center;
+}
+
+.gallery h2{
+font-size:42px;
+color:#8B0000;
+margin-bottom:40px;
+}
+
+.gallery-box{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery-box img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+transition:.3s;
+}
+
+.gallery-box img:hover{
+transform:scale(1.05);
+}
+
+</style>
+
+<section class="special">
+
+<h2>Chef Special</h2>
+
+<div class="special-box">
+
+<div class="special-card">
+<img src="https://picsum.photos/300/220?steak">
+<h3>Grilled Steak</h3>
+<p>Special grilled steak with fresh vegetables.</p>
+</div>
+
+<div class="special-card">
+<img src="https://picsum.photos/300/220?chicken">
+<h3>Fried Chicken</h3>
+<p>Crispy fried chicken served with fries.</p>
+</div>
+
+<div class="special-card">
+<img src="https://picsum.photos/300/220?dessert">
+<h3>Chocolate Dessert</h3>
+<p>Sweet chocolate dessert for your family.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="gallery">
+
+<h2>Food Gallery</h2>
+
+<div class="gallery-box">
+
+<img src="https://picsum.photos/400/300?food1">
+
+<img src="https://picsum.photos/400/300?food2">
+
+<img src="https://picsum.photos/400/300?food3">
+
+<img src="https://picsum.photos/400/300?food4">
+
+</div>
+
+</section>
+<style>
+
+.reservation{
+padding:80px 8%;
+background:#fff8f0;
+text-align:center;
+}
+
+.reservation h2{
+font-size:42px;
+color:#8B0000;
+margin-bottom:35px;
+}
+
+.form-box{
+max-width:650px;
+margin:auto;
+}
+
+.form-box input,
+.form-box textarea{
+width:100%;
+padding:15px;
+margin:12px 0;
+font-size:17px;
+border:1px solid #ccc;
+border-radius:8px;
+outline:none;
+}
+
+.form-box textarea{
+height:140px;
+resize:none;
+}
+
+.form-box button{
+padding:15px 35px;
+background:#8B0000;
+color:#fff;
+border:none;
+border-radius:8px;
+font-size:18px;
+cursor:pointer;
+transition:.3s;
+}
+
+.form-box button:hover{
+background:#b22222;
+}
+
+.contact{
+padding:70px 8%;
+background:#ffffff;
+text-align:center;
+}
+
+.contact h2{
+font-size:42px;
+color:#8B0000;
+margin-bottom:25px;
+}
+
+.contact p{
+font-size:20px;
+margin:10px 0;
+color:#444;
+}
+
+footer{
+background:#8B0000;
+color:#fff;
+text-align:center;
+padding:25px;
+margin-top:40px;
+}
+
+</style>
+
+<section class="reservation">
+
+<h2>Book Your Table</h2>
+
+<form class="form-box" id="bookingForm">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<textarea placeholder="Special Request"></textarea>
+
+<button type="submit">Reserve Now</button>
+
+</form>
+
+</section>
+
+<section class="contact">
+
+<h2>Contact Us</h2>
+
+<p>📍 Main City Road, Pakistan</p>
+
+<p>📞 +92 300 1234567</p>
+
+<p>✉️ foodhouse@email.com</p>
+
+</section>
+
+<footer>
+
+<h3>🍔 Food House Restaurant</h3>
+
+<p>Fresh Food • Fast Service • Best Taste</p>
+
+</footer>
+
+<script>
+
+document.getElementById("bookingForm").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+alert("Your table has been reserved successfully!");
+
+});
+window.addEventListener("scroll",function(){
+
+document.querySelectorAll(".food-card,.special-card,.gallery-box img").forEach(function(item){
+
+let top=item.getBoundingClientRect().top;
+
+if(top<window.innerHeight-100){
+item.style.opacity="1";
+item.style.transform="translateY(0)";
+}
+
+});
+
+});
+
+document.querySelectorAll(".food-card,.special-card,.gallery-box img").forEach(function(item){
+
+item.style.opacity="0";
+item.style.transform="translateY(40px)";
+item.style.transition="all .8s";
+
+});
+
+document.querySelectorAll("button").forEach(function(btn){
+
+btn.addEventListener("mouseenter",function(){
+
+btn.style.transform="scale(1.05)";
+
+});
+
+btn.addEventListener("mouseleave",function(){
+
+btn.style.transform="scale(1)";
+
+});
+
+});
+
+</script>
+
+</body>
+  </html>
